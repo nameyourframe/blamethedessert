@@ -1,0 +1,47 @@
+# BlameTheDessert
+
+> Mystery dinner party for 4 to 10 guests as a PDF: your case is newly drawn and set in your own rooms. Even the host has to guess. Five cases, some for kids without a murder.
+
+- Choose a case and guests: Enter the names, tick your rooms and pick one of five cases.
+- Print face down and fold: The secret sheets come out of the printer with the text facing down. That is why you can play along.
+- Eat, ask, search: Each course comes with two clues hidden in your home. Over dessert everyone votes.
+
+## Prices
+- Mystery dinner: €14.90 (One newly drawn case as a PDF: poster, invitations, place cards, menu, secret sheets, clues, detective sheet, solution and certificate)
+
+Orders are not open yet. Designing and the preview are free.
+
+## Questions
+
+### Why don’t I know who did it if I am the host?
+The computer draws the culprit, time, place and traces only when your original is created. You print the secret sheets face down and fold them so that only the name or hiding place shows.
+
+### Can every case be solved?
+Yes. Each drawn case is checked by calculation before it goes into your file. With all the clues, exactly one person remains.
+
+### How many guests is it for?
+Four to ten people, including you. Everyone gets their own job and their own secret sheet.
+
+### Does it work with children?
+Yes. “The Last Dessert” and “The Goose Is Gone” are meant for ages 8 and up, “Stopped in the Snow” for 12 and up. Nobody dies in these cases.
+
+### Do we have to dress up?
+No. The invitation lists three small things, such as a hat or a tea cup. They can be homemade or just pretend.
+
+### What if someone cancels at the last minute?
+Another person takes over the sheet and answers for the missing guest. The case can still be solved.
+
+### Can we play the same case again?
+Yes, with a new original. The culprit, time, place and traces are then drawn again.
+
+### What do I print, and how often?
+The detective sheet once per guest, everything else once. Two pages in the set explain each step.
+
+### Is it suitable for an office party?
+“The Last Cup” is made for that. It is about a coffee machine, uses office jobs and has no murder.
+
+## Languages
+- English: https://nameyourframe.github.io/blamethedessert/
+- Deutsch: https://nameyourframe.github.io/blamethedessert/de.html
+- Español: https://nameyourframe.github.io/blamethedessert/es.html
+- Français: https://nameyourframe.github.io/blamethedessert/fr.html
