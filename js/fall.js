@@ -55,7 +55,7 @@
   function namen(t) { const aus = []; for (const q of String(t || '').split(/[\n,;]+/).map(s => s.trim().replace(/\s+/g, ' ').slice(0, 22)).filter(Boolean)) if (!aus.some(v => v.toLowerCase() === q.toLowerCase())) aus.push(q); return aus; }
 
   // Vier Zeiten in der Stunde vor dem Essen, dazu der Beginn, in der Schreibweise der Sprache
-  const uhr = (min, l) => { min = (min + 1440) % 1440; const h = Math.floor(min / 60), m = String(min % 60).padStart(2, '0'); return l === 'en' ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'}` : l === 'fr' ? `${h} h ${m}` : l === 'es' ? `${h}:${m} h` : `${h}:${m} Uhr`; };
+  const uhr = (min, l) => { min = (min + 1440) % 1440; const h = Math.floor(min / 60), m = String(min % 60).padStart(2, '0'); return l === 'en' ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'}` : l === 'fr' ? `${h} h ${m}` : l === 'es' ? `${h}:${m} h` : l === 'nl' ? `${h}.${m} uur` : l === 'pt' ? `${h}h${m}` : `${h}:${m} Uhr`; };
   const zeiten = (beginn, l) => { const m = /^(\d{1,2}):(\d\d)$/.exec(beginn || ''), b = m ? +m[1] * 60 + +m[2] : 1140; return { vier: [60, 45, 30, 15].map(q => uhr(b - q, l)), beginn: uhr(b, l) }; };
 
   /* a: { thema, gaeste:[…], raeume:[…], stufe, papier, wann, beginn, wo, gang:[3], look, keim, taeter?, original? } · D: Texte einer Sprache · l: Sprache

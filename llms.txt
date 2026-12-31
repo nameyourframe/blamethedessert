@@ -53,3 +53,5 @@ The detective sheet once per guest, everything else once. Two pages in the set e
 - Deutsch: https://nameyourframe.github.io/blamethedessert/de.html
 - Español: https://nameyourframe.github.io/blamethedessert/es.html
 - Français: https://nameyourframe.github.io/blamethedessert/fr.html
+- Nederlands: https://nameyourframe.github.io/blamethedessert/nl.html
+- Português: https://nameyourframe.github.io/blamethedessert/pt.html
